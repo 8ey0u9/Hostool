@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    
+    <!-- 允许用户选择的文件读写权限 -->
+    <key>com.apple.security.files.user-selected.read-write</key>
+    <true/>
+    
+    <!-- 允许对特定路径的读写权限 -->
+    <key>com.apple.security.temporary-exception.files.absolute-path.read-write</key>
+    <array>
+        <string>/etc/hosts</string>
+        <string>/private/etc/hosts</string>
+    </array>
+    
+    <!-- 允许使用 Apple Events -->
+    <key>com.apple.security.automation.apple-events</key>
+    <true/>
+    
+    <!-- 允许对特定应用的 Apple Events 权限 -->
+    <key>com.apple.security.scripting-targets</key>
+    <dict>
+        <key>com.apple.Terminal</key>
+        <array>
+            <string>com.apple.Terminal.shell-script</string>
+        </array>
+    </dict>
+</dict>
+</plist>
